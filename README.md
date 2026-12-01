@@ -32,13 +32,14 @@
   <img src="./assets/footer-quote.svg" alt="To lose your path is the way to find that path — BTS" width="100%" />
 </p>
 
-### Connect
+<h3 align="center">Connect</h3>
 
-<p>
+<p align="center">
   <a href="https://www.linkedin.com/in/dhiyamurugan22">
-    <img src="https://img.shields.io/badge/LinkedIn-dhiyamurugan22-2b2144?style=flat-square&logo=linkedin&logoColor=ede9fe" alt="LinkedIn" />
+    <img src="./assets/connect-linkedin.svg" alt="LinkedIn — dhiyamurugan22" height="50" />
   </a>
+  &nbsp;&nbsp;
   <a href="mailto:dhiyamurugan2008@gmail.com">
-    <img src="https://img.shields.io/badge/Email-dhiyamurugan2008%40gmail.com-2b2144?style=flat-square&logo=gmail&logoColor=ede9fe" alt="Email" />
+    <img src="./assets/connect-email.svg" alt="Email — dhiyamurugan2008@gmail.com" height="50" />
   </a>
 </p>
