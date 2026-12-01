@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 92" width="860" height="92" role="img" aria-label="Purple footer quote card">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#12101a" />
+      <stop offset="100%" stop-color="#1e1536" />
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="859" height="91" rx="12" fill="url(#bg)" stroke="#2e244d" stroke-width="1" />
+
+  <text x="26" y="42" fill="#c4b5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-style="italic" font-weight="500">
+    "Simplicity is prerequisite for reliability."
+  </text>
+  <text x="26" y="65" fill="#7c7694" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">
+    — Edsger W. Dijkstra  ·  Building thoughtfully, one commit at a time
+  </text>
+
+  <!-- Subtle purple contribution-tile motif on the right -->
+  <g transform="translate(696, 23)">
+    <rect x="0"  y="0"  width="12" height="12" rx="2.5" fill="#231a3a" />
+    <rect x="16" y="0"  width="12" height="12" rx="2.5" fill="#4c2d8a" />
+    <rect x="32" y="0"  width="12" height="12" rx="2.5" fill="#6d3fc4" />
+    <rect x="48" y="0"  width="12" height="12" rx="2.5" fill="#36255e" />
+    <rect x="64" y="0"  width="12" height="12" rx="2.5" fill="#8b5cf6" />
+    <rect x="80" y="0"  width="12" height="12" rx="2.5" fill="#c4b5fd" />
+    <rect x="96" y="0"  width="12" height="12" rx="2.5" fill="#573799" />
+    <rect x="112" y="0" width="12" height="12" rx="2.5" fill="#8358db" />
+    <rect x="128" y="0" width="12" height="12" rx="2.5" fill="#c4b5fd" />
+
+    <rect x="0"  y="16" width="12" height="12" rx="2.5" fill="#573799" />
+    <rect x="16" y="16" width="12" height="12" rx="2.5" fill="#8358db" />
+    <rect x="32" y="16" width="12" height="12" rx="2.5" fill="#c4b5fd" />
+    <rect x="48" y="16" width="12" height="12" rx="2.5" fill="#6d3fc4" />
+    <rect x="64" y="16" width="12" height="12" rx="2.5" fill="#c4b5fd" />
+    <rect x="80" y="16" width="12" height="12" rx="2.5" fill="#573799" />
+    <rect x="96" y="16" width="12" height="12" rx="2.5" fill="#36255e" />
+    <rect x="112" y="16" width="12" height="12" rx="2.5" fill="#a78bfa" />
+    <rect x="128" y="16" width="12" height="12" rx="2.5" fill="#6d3fc4" />
+
+    <rect x="0"  y="32" width="12" height="12" rx="2.5" fill="#36255e" />
+    <rect x="16" y="32" width="12" height="12" rx="2.5" fill="#6d3fc4" />
+    <rect x="32" y="32" width="12" height="12" rx="2.5" fill="#a78bfa" />
+    <rect x="48" y="32" width="12" height="12" rx="2.5" fill="#c4b5fd" />
+    <rect x="64" y="32" width="12" height="12" rx="2.5" fill="#4c2d8a" />
+    <rect x="80" y="32" width="12" height="12" rx="2.5" fill="#8b5cf6" />
+    <rect x="96" y="32" width="12" height="12" rx="2.5" fill="#c4b5fd" />
+    <rect x="112" y="32" width="12" height="12" rx="2.5" fill="#573799" />
+    <rect x="128" y="32" width="12" height="12" rx="2.5" fill="#a78bfa" />
+  </g>
+</svg>

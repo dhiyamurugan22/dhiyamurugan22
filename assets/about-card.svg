@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-label="Education, Foundations, and Career Interests">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12101a" />
+      <stop offset="100%" stop-color="#1a142b" />
+    </linearGradient>
+    <radialGradient id="top-glow" cx="15%" cy="0%" r="60%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#12101a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="859" height="219" rx="14" fill="url(#card-bg)" stroke="#2e244d" stroke-width="1" />
+  <rect x="1" y="1" width="858" height="218" rx="13.5" fill="url(#top-glow)" />
+
+  <!-- Vertical divider -->
+  <line x1="430" y1="26" x2="430" y2="194" stroke="#2e244d" stroke-width="1" />
+
+  <!-- Left Column: Education & CS Foundations -->
+  <text x="28" y="42" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">
+    EDUCATION &amp; FOUNDATIONS
+  </text>
+
+  <text x="28" y="76" fill="#eef0f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">
+    Madras Institute of Technology (MIT)
+  </text>
+  <text x="28" y="100" fill="#c4b5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">
+    Computer Science and Engineering · Class of 2029
+  </text>
+  <text x="28" y="124" fill="#9894ab" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">
+    Second-year Undergraduate · Chennai, Tamil Nadu, India
+  </text>
+
+  <!-- Core concepts pills -->
+  <g transform="translate(28, 146)">
+    <rect x="0" y="0" width="94" height="26" rx="6" fill="#231b38" stroke="#3b2d63" stroke-width="1" />
+    <text x="47" y="17" text-anchor="middle" fill="#ddd6fe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">DSA</text>
+
+    <rect x="104" y="0" width="94" height="26" rx="6" fill="#231b38" stroke="#3b2d63" stroke-width="1" />
+    <text x="151" y="17" text-anchor="middle" fill="#ddd6fe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">OOP</text>
+
+    <rect x="208" y="0" width="166" height="26" rx="6" fill="#231b38" stroke="#3b2d63" stroke-width="1" />
+    <text x="291" y="17" text-anchor="middle" fill="#ddd6fe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Software Engineering</text>
+  </g>
+
+  <!-- Right Column: Career Interests -->
+  <text x="458" y="42" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">
+    CAREER INTERESTS
+  </text>
+
+  <g transform="translate(458, 64)">
+    <rect x="0" y="0" width="174" height="32" rx="8" fill="#261b42" stroke="#5b3ea8" stroke-width="1" />
+    <circle cx="16" cy="16" r="3.5" fill="#a78bfa" />
+    <text x="28" y="20" fill="#ede9fe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Software Engineering</text>
+
+    <rect x="184" y="0" width="188" height="32" rx="8" fill="#1e1730" stroke="#3b2d63" stroke-width="1" />
+    <circle cx="200" cy="16" r="3.5" fill="#c4b5fd" />
+    <text x="212" y="20" fill="#ddd6fe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Full-Stack Development</text>
+
+    <rect x="0" y="44" width="180" height="32" rx="8" fill="#1e1730" stroke="#3b2d63" stroke-width="1" />
+    <circle cx="16" cy="60" r="3.5" fill="#a78bfa" />
+    <text x="28" y="64" fill="#ddd6fe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Backend Development</text>
+
+    <rect x="190" y="44" width="144" height="32" rx="8" fill="#1e1730" stroke="#3b2d63" stroke-width="1" />
+    <circle cx="206" cy="60" r="3.5" fill="#c4b5fd" />
+    <text x="218" y="64" fill="#ddd6fe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Problem Solving</text>
+
+    <rect x="0" y="88" width="134" height="32" rx="8" fill="#261b42" stroke="#5b3ea8" stroke-width="1" />
+    <circle cx="16" cy="104" r="3.5" fill="#d8b4fe" />
+    <text x="28" y="108" fill="#ede9fe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">UI/UX Design</text>
+  </g>
+</svg>
