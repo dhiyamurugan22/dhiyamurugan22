@@ -56,7 +56,7 @@ Second-year **Computer Science and Engineering** student at **Madras Institute o
 ### Connect
 
 <p>
-  <a href="https://github.com/your-github-username">
+  <a href="https://github.com/dhiyamurugan22">
     <img src="https://img.shields.io/badge/GitHub-Profile-2b2144?style=flat-square&logo=github&logoColor=ede9fe" alt="GitHub" />
   </a>
   <a href="https://linkedin.com/in/your-linkedin-handle">
@@ -69,6 +69,6 @@ Second-year **Computer Science and Engineering** student at **Madras Institute o
 
 <!--
   Quick Setup Notes:
-  1. Replace the placeholder GitHub, LinkedIn, and Email links in the Connect section (and link each Featured Project title to its repository URL).
-  2. Push this README.md and the ./assets/ folder to your <your-github-username>/<your-github-username> public repository.
+  1. Replace the placeholder LinkedIn and Email links in the Connect section (and link each Featured Project title to its repository URL).
+  2. Push changes to your dhiyamurugan22/dhiyamurugan22 public repository.
 -->
