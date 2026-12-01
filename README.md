@@ -21,15 +21,15 @@
 ### GitHub Activity &amp; Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dhiyamurugan22&theme=dracula" alt="Dhiya Murugan GitHub Contribution Graph" width="100%" />
+  <img src="./assets/activity-card.svg" alt="Dhiya Murugan GitHub Contribution Graph" width="100%" />
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dhiyamurugan22&theme=dracula" alt="Dhiya Murugan GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=dhiyamurugan22&background=12101a&border=2e244d&stroke=2e244d&ring=8b5cf6&fire=c4b5fd&currStreakNum=ede9fe&sideNums=ede9fe&currStreakLabel=a78bfa&sideLabels=a78bfa&dates=9894ab" alt="Dhiya Murugan GitHub Streak" width="49%" />
+  <img src="./assets/stats-card.svg" alt="Dhiya Murugan GitHub Stats" width="41.5%" />
+  <img src="./assets/streak-card.svg" alt="Dhiya Murugan GitHub Streak" width="56.5%" />
 </p>
 
 <p align="center">
-  <img src="./assets/footer-quote.svg" alt="Simplicity is prerequisite for reliability — Edsger W. Dijkstra" width="100%" />
+  <img src="./assets/footer-quote.svg" alt="To lose your path is the way to find that path — BTS" width="100%" />
 </p>
 
 ### Connect

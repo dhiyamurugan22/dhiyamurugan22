@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 484 236" width="484" height="236" role="img" aria-label="Dhiya Murugan Contribution Streak">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12101a" />
+      <stop offset="100%" stop-color="#181326" />
+    </linearGradient>
+    <linearGradient id="center-card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22173d" />
+      <stop offset="100%" stop-color="#161126" />
+    </linearGradient>
+    <linearGradient id="ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4b5fd" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="483" height="235" rx="14" fill="url(#bg)" stroke="#2e244d" stroke-width="1" />
+
+  <text x="24" y="34" fill="#eef0f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">
+    The rhythm of showing up
+  </text>
+  <text x="24" y="53" fill="#88829e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">
+    Small steps. Lasting impact.
+  </text>
+
+  <!-- Left: Total Contributions -->
+  <g transform="translate(82, 134)" text-anchor="middle">
+    <text x="0" y="-4" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800">
+      142
+    </text>
+    <text x="0" y="20" fill="#c4b5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+      Total contributions
+    </text>
+    <text x="0" y="39" fill="#7c7694" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">
+      Sep 20, 2025 - Present
+    </text>
+  </g>
+
+  <!-- Center: Highlighted Current Streak Card -->
+  <rect x="166" y="72" width="152" height="146" rx="12" fill="url(#center-card)" stroke="#4c3582" stroke-width="1" />
+  <g transform="translate(242, 122)">
+    <circle cx="0" cy="0" r="30" fill="none" stroke="url(#ring-grad)" stroke-width="3.2" />
+    <!-- Subtle flame badge at top of ring -->
+    <circle cx="0" cy="-30" r="8" fill="#1a1230" />
+    <path d="M0,-36 C3,-33 4,-30 2.5,-27.5 C1.5,-26 -1.5,-26 -2.5,-27.5 C-4,-30 -2,-33 0,-36 Z" fill="#c4b5fd" />
+    <text x="0" y="9" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="800">
+      2
+    </text>
+  </g>
+  <text x="242" y="176" text-anchor="middle" fill="#c4b5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">
+    Current streak
+  </text>
+  <text x="242" y="196" text-anchor="middle" fill="#88829e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">
+    Dec 1 - Dec 2
+  </text>
+
+  <!-- Right: Longest Streak -->
+  <g transform="translate(402, 134)" text-anchor="middle">
+    <text x="0" y="-4" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800">
+      6
+    </text>
+    <text x="0" y="20" fill="#c4b5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+      Longest streak
+    </text>
+    <text x="0" y="39" fill="#7c7694" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">
+      Sep 17 - Sep 22
+    </text>
+    <text x="0" y="58" fill="#6c6780" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.2">
+      DAYS
+    </text>
+  </g>
+</svg>

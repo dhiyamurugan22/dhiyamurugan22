@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 225" width="860" height="225" role="img" aria-label="Dhiya Murugan GitHub Contribution Graph">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171029" />
+      <stop offset="38%" stop-color="#12101a" />
+      <stop offset="100%" stop-color="#141120" />
+    </linearGradient>
+
+    <radialGradient id="left-glow" cx="10%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#12101a" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="area-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.58" />
+      <stop offset="65%" stop-color="#7c3aed" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#4c1d95" stop-opacity="0.02" />
+    </linearGradient>
+
+    <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="65%" stop-color="#c4b5fd" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer card -->
+  <rect x="0.5" y="0.5" width="859" height="224" rx="14" fill="url(#card-bg)" stroke="#2e244d" stroke-width="1" />
+  <rect x="1" y="1" width="858" height="223" rx="13.5" fill="url(#left-glow)" />
+
+  <!-- Subtle vertical divider -->
+  <line x1="262" y1="18" x2="262" y2="207" stroke="#261e3f" stroke-width="1" />
+
+  <!-- Left Summary Panel -->
+  <text x="28" y="38" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">
+    YOUR GITHUB UNIVERSE
+  </text>
+
+  <text x="28" y="88" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1">
+    142
+  </text>
+  <text x="28" y="110" fill="#c4b5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">
+    Contributions on GitHub
+  </text>
+
+  <!-- Public repos -->
+  <g transform="translate(28, 144)">
+    <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z" fill="#9894ab" />
+    <text x="24" y="12.5" fill="#ede9fe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">11</text>
+    <text x="44" y="12.5" fill="#9894ab" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Public repos</text>
+  </g>
+
+  <!-- Joined GitHub -->
+  <g transform="translate(28, 174)">
+    <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm7-3.25v2.992l2.028.812a.75.75 0 0 1-.557 1.392l-2.5-1A.751.751 0 0 1 7 8.25v-3.5a.75.75 0 0 1 1.5 0Z" fill="#9894ab" />
+    <text x="24" y="12.5" fill="#9894ab" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Joined GitHub 1 year ago</text>
+  </g>
+
+  <!-- Right Graph Header -->
+  <text x="290" y="38" fill="#ede9fe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">
+    Contributions in the last year
+  </text>
+  <text x="832" y="38" text-anchor="end" fill="#7c7694" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.8">
+    NOV 2025 — NOV 2026
+  </text>
+
+  <!-- Horizontal gridlines & Y-axis labels -->
+  <g stroke="#241d38" stroke-width="1">
+    <line x1="290" y1="62" x2="804" y2="62" />
+    <line x1="290" y1="91" x2="804" y2="91" />
+    <line x1="290" y1="120" x2="804" y2="120" />
+    <line x1="290" y1="149" x2="804" y2="149" />
+    <line x1="290" y1="178" x2="804" y2="178" />
+  </g>
+
+  <g fill="#6c6780" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" text-anchor="end">
+    <text x="832" y="65">55</text>
+    <text x="832" y="94">45</text>
+    <text x="832" y="123">30</text>
+    <text x="832" y="152">15</text>
+    <text x="832" y="181">0</text>
+  </g>
+
+  <!-- Scaled real contribution spline (380x110 -> 514x114 at x=290, y=64) -->
+  <g transform="translate(290, 64) scale(1.3526, 1.036)">
+    <path d="M0,110C9.62,110,19.24,110,28.86,110C38.80,110,48.74,110,58.68,110C68.62,110,78.57,110,88.51,110C97.49,110,106.46,110,115.44,110C125.38,110,135.32,110,145.27,110C154.89,110,164.51,110,174.13,110C184.07,110,194.01,109.33,203.95,108C213.57,106.71,223.19,104,232.81,96C242.75,87.73,252.69,43.33,262.63,28C272.57,12.67,282.51,4,292.46,4C302.08,4,311.70,33.64,321.32,50C331.26,66.90,341.20,104,351.14,104C360.76,104,370.38,102,380,100L380,110L0,110Z" fill="url(#area-fill)" />
+    <path d="M0,110C9.62,110,19.24,110,28.86,110C38.80,110,48.74,110,58.68,110C68.62,110,78.57,110,88.51,110C97.49,110,106.46,110,115.44,110C125.38,110,135.32,110,145.27,110C154.89,110,164.51,110,174.13,110C184.07,110,194.01,109.33,203.95,108C213.57,106.71,223.19,104,232.81,96C242.75,87.73,252.69,43.33,262.63,28C272.57,12.67,282.51,4,292.46,4C302.08,4,311.70,33.64,321.32,50C331.26,66.90,341.20,104,351.14,104C360.76,104,370.38,102,380,100" fill="none" stroke="url(#line-grad)" stroke-width="2.2" stroke-linecap="round" />
+  </g>
+
+  <!-- X-axis date ticks -->
+  <g fill="#7c7694" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" text-anchor="middle">
+    <text x="302" y="200">25/11</text>
+    <text x="384" y="200">26/01</text>
+    <text x="467" y="200">26/03</text>
+    <text x="550" y="200">26/05</text>
+    <text x="633" y="200">26/07</text>
+    <text x="716" y="200">26/09</text>
+    <text x="794" y="200">26/11</text>
+  </g>
+</svg>
