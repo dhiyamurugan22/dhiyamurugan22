@@ -343,7 +343,8 @@ def render_activity_svg(metrics: dict) -> str:
         f'    <text x="{x}" y="200">{escape(lbl)}</text>' for x, lbl in zip(tick_xs, ticks)
     )
 
-    total_str = f"{metrics['last_year_total']:,}"
+    total_str = f"{metrics['streaks']['total']:,}"
+    last_year_str = f"{metrics['last_year_total']:,}"
     repos_str = str(metrics["public_repos"])
     joined_str = escape(metrics["joined_label"])
 
@@ -403,7 +404,7 @@ def render_activity_svg(metrics: dict) -> str:
   </g>
 
   <text x="290" y="38" fill="#ede9fe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">
-    Contributions in the last year
+    Contributions in the last year ({last_year_str})
   </text>
   <text x="832" y="38" text-anchor="end" fill="#7c7694" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.8">
     {escape(range_label)}
