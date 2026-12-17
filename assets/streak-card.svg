@@ -41,14 +41,14 @@
     <circle cx="0" cy="-30" r="8" fill="#1a1230" />
     <path d="M0,-36 C3,-33 4,-30 2.5,-27.5 C1.5,-26 -1.5,-26 -2.5,-27.5 C-4,-30 -2,-33 0,-36 Z" fill="#c4b5fd" />
     <text x="0" y="9" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="800">
-      3
+      0
     </text>
   </g>
   <text x="242" y="176" text-anchor="middle" fill="#c4b5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">
     Current streak
   </text>
   <text x="242" y="196" text-anchor="middle" fill="#88829e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">
-    Dec 13 - Dec 15
+    No active streak
   </text>
 
   <g transform="translate(402, 134)" text-anchor="middle">
